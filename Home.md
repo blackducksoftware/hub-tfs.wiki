@@ -18,7 +18,7 @@
 
 To download the Hub TFS plugin:
 
-Navigate to https://github.com/blackducksoftware/TFS-hub/releases
+Navigate to https://github.com/blackducksoftware/hub-tfs/releases
 
 Download and save the .vsix file to a temporary location.
 
