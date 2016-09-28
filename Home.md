@@ -7,6 +7,13 @@
 * Black Duck Hub Scan Task to configure scanning a project and uploading data to the Black Duck Hub.
 * Supports build failure on Black Duck Hub policy violations.
 
+### 0.1.1
+* Updated logging
+
+### 0.2.0
+* Exclude "$tf" folder
+* Requires Hub 3.3.0+
+
 ## Downloading and Installing the Hub TFS Plugin
 
 To download the Hub TFS plugin:
