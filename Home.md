@@ -1,7 +1,7 @@
 ## Documentation
-0.1.0 - 0.2.0: Requires Team Foundation Server 2015 and the .NET Framework 4.5.
+0.1.0 - 0.3.0: Requires Team Foundation Server 2015 and the .NET Framework 4.5.
 
-0.2.0: Requires Hub 3.3.0+
+0.2.0 - 0.3.0: Requires Hub 3.3.0+
 
 ## Release Notes
 
