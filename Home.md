@@ -16,6 +16,10 @@
 * Exclude "$tf" folder
 * Requires Hub 3.3.0+
 
+### 0.3.0
+* This version will determine if you're using a different Hub version, and use that version's scan client. If the scan client cannot be found locally, the plugin will download it from the Hub.
+
+
 ## Downloading and Installing the Hub TFS Plugin
 
 To download the Hub TFS plugin:
