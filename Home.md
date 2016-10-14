@@ -20,7 +20,7 @@
 * This version will determine if you're using a different Hub version, and use that version's scan client. If the scan client cannot be found locally, the plugin will download it from the Hub.
 
 ### 0.4.0
-* Build parameter included to specify scan target. If left blank, the the location of the 'BUILD_SOURCESDIRECTORY' environment variable will be scanned
+* Build parameter included to specify scan target. If left blank, the the location of the 'BUILD_SOURCESDIRECTORY' environment variable will be scanned.
 
 ## Downloading and Installing the Hub TFS Plugin
 
