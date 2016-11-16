@@ -34,6 +34,7 @@ Download and save the .vsix file to a temporary location.
 
 1. Log in to TFS as a Server Administrator.
 2. Click the “Available extensions” icon in the upper right-hand corner, and select “Manage extensions”
+   * This can also be accessed by navigating to: https://{server}/tfs/_gallery
 3. Click “Upload new extension”
 4. Select the .vsix file you just downloaded and click “Upload”
 5. Click the “Install” button to start the install process of this extension. You have to be a Team Project Collection Administrator to install an extension. 
