@@ -1,7 +1,9 @@
 ## Documentation
-0.1.0 - 0.3.0: Requires Team Foundation Server 2015 (Update 2+) and the .NET Framework 4.5.
+0.1.0 - 0.5.0: Requires Team Foundation Server 2015 (Update 2+) and the .NET Framework 4.5.
 
-0.2.0 - 0.3.0: Requires Hub 3.3.0+
+0.2.0 - 0.4.0: Requires Hub 3.3.0+
+
+0.5.0: Requires Hub 3.4.0+
 
 ## Release Notes
 
@@ -21,6 +23,10 @@
 
 ### 0.4.0
 * Build parameter included to specify scan target. If left blank, the the location of the 'BUILD_SOURCESDIRECTORY' environment variable will be scanned.
+
+### 0.5.0
+* Hub 3.4.0 includes more verbose error messages. This release will convey any new error messages to the build logs.
+
 
 ## Downloading and Installing the Hub TFS Plugin
 
