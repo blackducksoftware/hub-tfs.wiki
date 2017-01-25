@@ -1,9 +1,9 @@
 ## Documentation
-0.1.0 - 0.5.0: Requires Team Foundation Server 2015 (Update 2+) and the .NET Framework 4.5.
+0.1.0 - 1.0.0: Requires Team Foundation Server 2015 (Update 2+) and the .NET Framework 4.5.
 
 0.2.0 - 0.4.0: Requires Hub 3.3.0+
 
-0.5.0: Requires Hub 3.4.0+
+0.5.0 - 1.0.0: Requires Hub 3.4.0+
 
 ## Release Notes
 
@@ -27,14 +27,16 @@
 ### 0.5.0
 * Hub 3.4.0 includes more verbose error messages. This release will convey any new error messages to the build logs.
 
+### 1.0.0
+* This release provides the ability to communicate with a Hub instance via a TFS Service Endpoint.
+
+
 
 ## Downloading and Installing the Hub TFS Plugin
 
-To download the Hub TFS plugin:
+Visit the VSTS Marketplace listing, and either install or download the extension: https://marketplace.visualstudio.com/items?itemName=black-duck-software.hub-tfs
 
-Navigate to https://github.com/blackducksoftware/hub-tfs/releases
-
-Download and save the .vsix file to a temporary location.
+To install to an on-premise TFS instance, download and save the .vsix file to a temporary location.
 
 ## Installing the Hub TFS Plugin
 
@@ -47,7 +49,7 @@ Download and save the .vsix file to a temporary location.
 
 The extension will also be listed in the Team Foundation Server Extensions page now.
 
-## Configuring the Hub TFS Plugin
+## Configuring the Hub TFS Plugin (0.1.0 - 0.5.0)
 
 1. In TFS, create or edit a Build Definition.
 2. Click “Add build step…”
@@ -55,3 +57,13 @@ The extension will also be listed in the Team Foundation Server Extensions page 
 4. Enter the necessary information in all the required fields.
 5. In the  Server URL field, enter the URL of the Hub server, including the scheme and port number; for example: http://hub.blackducksoftware.com:8080
 6. Click Save.
+
+## Configuring the Hub TFS Plugin (1.0.0)
+
+1. In TFS, create or edit a Build Definition.
+2. Click “Add build step…”
+3. In the “Utility” section, locate “Black Duck Hub Scan” and click the “Add” button
+4. Enter the necessary information in all the required fields.
+5. In the "Black Duck Hub Service Endpoint" field, select or create a new Service Endpoint.
+6. Click Save.
+
