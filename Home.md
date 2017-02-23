@@ -1,37 +1,3 @@
-## Documentation
-0.1.0 - 1.0.0: Requires Team Foundation Server 2015 (Update 2+) and the .NET Framework 4.5.
-
-0.2.0 - 0.4.0: Requires Hub 3.3.0+
-
-0.5.0 - 1.0.0: Requires Hub 3.4.0+
-
-## Release Notes
-
-### 0.1.0
-* Black Duck Hub Scan Task to configure scanning a project and uploading data to the Black Duck Hub.
-* Supports build failure on Black Duck Hub policy violations.
-
-### 0.1.1
-* Updated logging
-
-### 0.2.0
-* Exclude "$tf" folder
-* Requires Hub 3.3.0+
-
-### 0.3.0
-* This version will determine if you're using a different Hub version, and use that version's scan client. If the scan client cannot be found locally, the plugin will download it from the Hub.
-
-### 0.4.0
-* Build parameter included to specify scan target. If left blank, the the location of the 'BUILD_SOURCESDIRECTORY' environment variable will be scanned.
-
-### 0.5.0
-* Hub 3.4.0 includes more verbose error messages. This release will convey any new error messages to the build logs.
-
-### 1.0.0
-* This release provides the ability to communicate with a Hub instance via a TFS Service Endpoint.
-
-
-
 ## Downloading and Installing the Hub TFS Plugin
 
 Visit the VSTS Marketplace listing, and either install or download the extension: https://marketplace.visualstudio.com/items?itemName=black-duck-software.hub-tfs
