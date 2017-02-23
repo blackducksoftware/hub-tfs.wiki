@@ -1,10 +1,10 @@
-## Downloading and Installing the Hub TFS Plugin
+## Downloading
 
 Visit the VSTS Marketplace listing, and either install or download the extension: https://marketplace.visualstudio.com/items?itemName=black-duck-software.hub-tfs
 
 To install to an on-premise TFS instance, download and save the .vsix file to a temporary location.
 
-## Installing the Hub TFS Plugin
+## Installation
 
 1. Log in to TFS as a Server Administrator.
 2. Click the “Available extensions” icon in the upper right-hand corner, and select “Manage extensions”
