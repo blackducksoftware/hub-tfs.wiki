@@ -23,3 +23,6 @@ Please note: on-premise installation requires Team Foundation Server 2015 (Updat
 
 ### 1.0.0
 * This release provides the ability to communicate with a Hub instance via a TFS Service Endpoint.
+
+### 1.1.0
+* Ability to specify a Code Location Name (requires Hub 3.5.0+ for this feature).
