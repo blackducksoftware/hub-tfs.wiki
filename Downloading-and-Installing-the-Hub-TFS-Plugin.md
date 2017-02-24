@@ -1,6 +1,6 @@
 ## Downloading
 
-Visit the VSTS Marketplace listing, and either install or download the extension: https://marketplace.visualstudio.com/items?itemName=black-duck-software.hub-tfs
+Visit the [VSTS Marketplace](https://marketplace.visualstudio.com/items?itemName=black-duck-software.hub-tfs) listing, and either install or download the extension.
 
 To install to an on-premise TFS instance, download and save the .vsix file to a temporary location.
 
