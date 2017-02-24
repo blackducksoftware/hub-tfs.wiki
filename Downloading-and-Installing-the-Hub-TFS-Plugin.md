@@ -4,31 +4,31 @@ Visit the [VSTS Marketplace](https://marketplace.visualstudio.com/items?itemName
 
 To install to an on-premise TFS instance, download and save the .vsix file to a temporary location.
 
-## Installation
+## Create a Black Duck Hub Service Endpoint
 
-1. Log in to TFS as a Server Administrator.
-2. Click the “Available extensions” icon in the upper right-hand corner, and select “Manage extensions”
-   * This can also be accessed by navigating to: https://{server}/tfs/_gallery
-3. Click “Upload new extension”
-4. Select the .vsix file you just downloaded and click “Upload”
-5. Click the “Install” button to start the install process of this extension. You have to be a Team Project Collection Administrator to install an extension. 
+Once the extension has been installed, you can create a service endpoint.
 
-The extension will also be listed in the Team Foundation Server Extensions page now.
+<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_1.png" width="250">
 
-## Configuring the Hub TFS Plugin (0.1.0 - 0.5.0)
+You'll need the server URL of your Black Duck Hub instance, and a valid username and password that applies to a role with scanning privileges.
 
-1. In TFS, create or edit a Build Definition.
-2. Click “Add build step…”
-3. In the “Utility” section, locate “Black Duck Hub Scan” and click the “Add” button
-4. Enter the necessary information in all the required fields.
-5. In the  Server URL field, enter the URL of the Hub server, including the scheme and port number; for example: http://hub.blackducksoftware.com:8080
-6. Click Save.
+<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_2.png" width="600">
 
-## Configuring the Hub TFS Plugin (1.0.0)
+## Add Black Duck Hub Scan Task
 
-1. In TFS, create or edit a Build Definition.
-2. Click “Add build step…”
-3. In the “Utility” section, locate “Black Duck Hub Scan” and click the “Add” button
-4. Enter the necessary information in all the required fields.
-5. In the "Black Duck Hub Service Endpoint" field, select or create a new Service Endpoint.
-6. Click Save.
+This extension will add the "Black Duck Hub Scan" task to the "Utility" section.
+
+<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_3.png" width="700">
+
+Once this task is added to your Build Definition, you'll then need to populate the necessary parameters:
+
+* Black Duck Hub Service Endpoint
+* Project Name
+* Project Version
+* Scan Target (optional)
+* Code Location Name (optional)
+* Fail the Build for Hub Policy Violations (optional)
+* Scan Timeout
+
+
+<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_4.png" width="700">
