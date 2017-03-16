@@ -26,3 +26,7 @@ Please note: on-premise installation requires Team Foundation Server 2015 (Updat
 
 ### 1.1.0
 * Ability to specify a Code Location Name (requires Hub 3.5.0+ for this feature).
+
+### 2.0.0
+* Ability to set build state (succeeded, partially succeeded, failed) on policy violations
+* Addition of Black Duck Risk Report as new build output tab
