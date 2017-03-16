@@ -27,7 +27,12 @@ Once this task is added to your Build Definition, you'll then need to populate t
 * Project Version
 * Scan Target (optional)
 * Code Location Name (optional)
-* Fail the Build for Hub Policy Violations (optional)
+* Set build state for Hub Policy Violations (optional)
+  * If selected, the build state can be set to any of the following:
+    * Succeeded
+    * Partially Succeeded
+    * Failed
+* Generate Black Duck Risk Report (optional)
 * Scan Timeout
 
 
