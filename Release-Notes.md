@@ -32,6 +32,6 @@ Please note: on-premise installation requires Team Foundation Server 2015 (Updat
 * Addition of Black Duck Risk Report as new build output tab
 
 ### 2.1.0
-* Black Duck Risk Report will show message during build processing, or if the user has selected to not generate it 
+* Black Duck Risk Report will display a message during build processing, or if it is not generated as part of the build
 * Validation of Scan Target
 * Validation of component version during Black Duck Risk Report generation
