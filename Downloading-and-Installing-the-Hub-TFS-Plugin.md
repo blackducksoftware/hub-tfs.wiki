@@ -8,17 +8,17 @@ To install to an on-premise TFS instance, download and save the .vsix file to a 
 
 Once the extension has been installed, you can create a service endpoint.
 
-<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_1.png" width="250">
+<img src="images/setup/figure_1.png" width="250">
 
 You'll need the server URL of your Black Duck Hub instance, and a valid username and password that applies to a role with scanning privileges.
 
-<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_2.png" width="600">
+<img src="images/setup/figure_2.png" width="600">
 
 ## Add Black Duck Hub Scan Task
 
 This extension will add the "Black Duck Hub Scan" task to the "Utility" section.
 
-<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_3.png" width="700">
+<img src="images/setup/figure_3.png" width="700">
 
 Once this task is added to your Build Definition, you'll then need to populate the necessary parameters:
 
@@ -36,4 +36,4 @@ Once this task is added to your Build Definition, you'll then need to populate t
 * Scan Timeout
 
 
-<img src="https://github.com/blackducksoftware/hub-tfs/blob/master/images_setup/figure_4.png" width="700">
+<img src="images/setup/figure_4.png" width="700">
